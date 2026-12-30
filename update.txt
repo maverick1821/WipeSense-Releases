@@ -1,3 +1,0 @@
-0.2.16
-21F06A151B3A31E618E8599CEA7E37FC186CC9A48F2BF371EEDBFDE21963C8FA
-Connect to Warcraft Logs from General Settings and test a report or fight link.

@@ -1,0 +1,3 @@
+0.2.14
+8959E470E755935B57ABBFF6563AE1C93F76CC78065BA6A04341BA337F25B4BC
+Token-free updates. Click the update button to install and restart.

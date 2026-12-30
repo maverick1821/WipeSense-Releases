@@ -1,3 +1,3 @@
-0.2.15
-64BD323A6518D55B796D1F2A91E54A62B30AD86B422A29C531531798242F555B
-Token-free Windows updater with TLS 1.2 and proxy support.
+0.2.16
+21F06A151B3A31E618E8599CEA7E37FC186CC9A48F2BF371EEDBFDE21963C8FA
+Connect to Warcraft Logs from General Settings and test a report or fight link.
